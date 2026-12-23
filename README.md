@@ -24,10 +24,9 @@ I am building both **Klipo**, the consumer-facing application, and **Klipo Admin
 ## Klipo — the shopper experience
 
 <div align="center">
-<a href="assets/home.png"><img src="assets/home.png" width="49%" alt="Klipo Hebrew search and category home screen"></a>
-<a href="assets/results.png"><img src="assets/results.png" width="49%" alt="Klipo search results with grouped product cards and price ranges"></a>
+<a href="assets/home.webp"><img src="assets/home.webp" width="100%" alt="Current Klipo home screen, natural-language search and shopping categories"></a>
 
-<sub>Home and example search results · approved consumer design, captured 22 Dec 2026 · local test data and placeholder imagery, not live retailer offers.</sub>
+<sub>Klipo home screen · current view supplied by the product owner, 23 Dec 2026.</sub>
 
 </div>
 
@@ -35,8 +34,6 @@ I am building both **Klipo**, the consumer-facing application, and **Klipo Admin
 - Category-based browsing, filters and product cards with price ranges.
 - Results organized around product identity rather than unstructured links.
 - A responsive experience designed for desktop and mobile, with separate installable test applications.
-
-[View mobile search results](assets/mobile.png)
 
 | Product challenge | Engineering approach |
 | --- | --- |
