@@ -30,6 +30,30 @@ I am building both **Klipo**, the consumer-facing application, and **Klipo Admin
 
 </div>
 
+### Search to comparison — Dyson V15 Detect
+
+<div align="center">
+<a href="assets/dyson-search.webp"><img src="assets/dyson-search.webp" width="281" alt="Dyson V15 Detect query with 20 product results"></a>
+<a href="assets/dyson-comparison.webp"><img src="assets/dyson-comparison.webp" width="281" alt="Selected Dyson V15 Detect Absolute model and comparison across 14 stores"></a>
+
+<sub>Search results → selected model → comparison across fourteen stores, as shown in the captured example.</sub>
+
+</div>
+
+The search view groups candidate products and variants. Selecting a specific model opens its own comparison view, with a minimum listed price, the number of stores offering the model, and a short price insight.
+
+### More examples
+
+<div align="center">
+<a href="assets/coffee-search.webp"><img src="assets/coffee-search.webp" width="384" alt="Coffee machine search with category and brand filters and 69 results"></a>
+<a href="assets/washer-store-offers.webp"><img src="assets/washer-store-offers.webp" width="369" alt="Washing machine offers listed by retailer, from lowest price"></a>
+
+<sub>Left: coffee machine search with filters and 69 products. Right: washing machine retailer-level offers, sorted by price.</sub>
+
+</div>
+
+*Screenshots of previously captured search outputs provided by the product owner. Prices, discounts, store counts and stock indications reflect the captured examples, not independently verified current listings.*
+
 - Natural-language search in Hebrew and an RTL interface.
 - Category-based browsing, filters and product cards with price ranges.
 - Results organized around product identity rather than unstructured links.
